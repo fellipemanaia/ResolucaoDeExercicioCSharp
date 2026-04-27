@@ -1,0 +1,14 @@
+C:\Users\fic\Desktop\atv1_cs\bin\Debug\net8.0\atv1_cs.exe
+C:\Users\fic\Desktop\atv1_cs\bin\Debug\net8.0\atv1_cs.deps.json
+C:\Users\fic\Desktop\atv1_cs\bin\Debug\net8.0\atv1_cs.runtimeconfig.json
+C:\Users\fic\Desktop\atv1_cs\bin\Debug\net8.0\atv1_cs.dll
+C:\Users\fic\Desktop\atv1_cs\bin\Debug\net8.0\atv1_cs.pdb
+C:\Users\fic\Desktop\atv1_cs\obj\Debug\net8.0\atv1_cs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Desktop\atv1_cs\obj\Debug\net8.0\atv1_cs.AssemblyInfoInputs.cache
+C:\Users\fic\Desktop\atv1_cs\obj\Debug\net8.0\atv1_cs.AssemblyInfo.cs
+C:\Users\fic\Desktop\atv1_cs\obj\Debug\net8.0\atv1_cs.csproj.CoreCompileInputs.cache
+C:\Users\fic\Desktop\atv1_cs\obj\Debug\net8.0\atv1_cs.dll
+C:\Users\fic\Desktop\atv1_cs\obj\Debug\net8.0\refint\atv1_cs.dll
+C:\Users\fic\Desktop\atv1_cs\obj\Debug\net8.0\atv1_cs.pdb
+C:\Users\fic\Desktop\atv1_cs\obj\Debug\net8.0\atv1_cs.genruntimeconfig.cache
+C:\Users\fic\Desktop\atv1_cs\obj\Debug\net8.0\ref\atv1_cs.dll
